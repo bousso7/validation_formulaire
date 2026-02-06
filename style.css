@@ -1,0 +1,30 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #f2f2f2;
+    padding: 70px;
+}
+.number{
+    background-color: #fff;
+      padding:  20px 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);  
+      max-width: 400px;
+     margin: auto;
+    
+}
+input{
+    margin-bottom: 20px; ;
+}
+button {
+      background-color:rgb(149, 132, 132);
+      color: white;
+      padding: 10px ;
+      margin-left: 350px;
+      border-radius: 4px;
+      font-size: 14px;
+      border: none;
+    }
+
+button:hover {
+    background-color: rgb(129, 186, 224);
+}

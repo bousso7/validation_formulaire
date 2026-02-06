@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <form action="" method="post" class="number" id="form">
+     <label for="">Email</label>
+     <input type="text" id="email" placeholder=" email"> <br> 
+     <label for="">telephone</label>
+     <input type="text" id="tel" placeholder=" numéro de télephone"> <br>
+      <label for="">Mot de passe</label>
+     <input type="password" id="mpd" placeholder=" mot de passe">
+     <button type="submit" id="btn">Envoyer</button>
+    </form> <br>
+     <p id="mes"> </p>
+    <script>
+         let message =document.getElementById("mes");
+         let form = document.getElementById("form");
+         form.addEventListener("submit",function(even){
+              even.preventDefault();
+               let tel= document.getElementById("tel").value;
+               let email = document.getElementById("email").value;
+               let mpd = document.getElementById("mpd").value;
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                const mpdRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).{8,}$/;
+
+              if ( tel.length <9 ){
+                  message.innerText = "Veuillez saisir un numéro de téléphone correct.";
+                  message.style.color = "red";
+              }else if (!emailRegex.test(email)) {
+                message.innerText = "Email invalide.";
+                message.style.color = "red";
+             }else if (!mpdRegex.test(mpd)) {
+                message.innerText = "Mot de passe invalide (8 caractères min, majuscule, minuscule, chiffre).";
+                message.style.color = "red";
+                } else {  
+             message.innerText = "Données valides";
+             message.style.color = "green";
+          }
+         });
+    </script>
+</body>
+</html>
